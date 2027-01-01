@@ -1,6 +1,6 @@
 # Software Test Forum – en nostalgisk genskabelse
 
-Sådan så softwaretestforum.dk ud i sommeren 2008. Siden er ikke et aktivt forum, og alle brugere og indlæg er opdigtede.
+Et nostalgisk kig på, hvordan softwaretestforum.dk så ud og føltes i sommeren 2008. Siden er ikke et aktivt forum: man kan klikke rundt, men ikke logge ind, søge eller skrive. Alle brugere og indlæg er opdigtede.
 
 - Ret indhold i `data.js`. Antal indlæg og "seneste indlæg" regnes ud automatisk.
 - Ret udseende i `style.css`.
@@ -8,9 +8,8 @@ Sådan så softwaretestforum.dk ud i sommeren 2008. Siden er ikke et aktivt foru
 
 ## Læg siden på GitHub Pages
 
-1. Opret et offentligt repo, og læg alle filer og mapper op.
-2. Gå til Settings > Pages.
-3. Vælg "Deploy from a branch", `main` og `/ (root)`, og gem.
+1. Gå til Settings > Pages i dette repo.
+2. Vælg "Deploy from a branch", `main` og `/ (root)`, og gem.
 
 ## Rettigheder
 

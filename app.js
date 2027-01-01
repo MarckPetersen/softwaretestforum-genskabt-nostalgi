@@ -50,7 +50,7 @@ const side = (aktiv, sti, indhold) => `<div id="site"><div id="container"><div i
 <div id="right">${modul('Konferencer', liste(MOEDER))}${modul('Job og karriere', liste(JOB))}${modul('Test værktøjer', '<ul><li><a href="#emne-14">Fejlliste i regneark?</a></li><li><a href="#emne-8">Når alle scripts er røde</a></li></ul>')}</div>
 </div>
 <div id="bottom"></div>
-<div id="footer"><p>&copy; 2008 Software Test Forum</p><p>Design by <a href="http://www.ueberkrass.de">www.ueberkrass.de</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, tilpasset)</p></div>
+<div id="footer"><p>Nostalgisk genskabelse. Ikke et aktivt forum. <a href="#om">Læs mere</a></p><p>&copy; 2008 Software Test Forum</p><p>Design by <a href="http://www.ueberkrass.de">www.ueberkrass.de</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, tilpasset)</p></div>
 </div></div></div>`;
 const tilbage = '<a class="back_button" href="#forside">Tilbage</a>';
 
@@ -66,10 +66,10 @@ const artikel = id => {
   const a = ARTIKLER[id] || JOB[id] || MOEDER[id];
   return a && side('', a[0], `<h1>${esc(a[0])}</h1><p class="small">${kortDato(a[1])}</p>${a[2].map(p => `<p>${esc(p)}</p>`).join('')}${tilbage}`);
 };
-const links = () => side('links', 'Links', `<h1>Links</h1><p>Her lå links til blogs, foreninger og værktøjer for testere. De gamle links er ikke taget med, da mange af siderne er væk i dag.</p><p>Disse virker stadig:</p><ul><li><a href="https://www.istqb.org">ISTQB</a></li><li><a href="https://www.dstb.dk">Danish Software Testing Board</a></li></ul>${tilbage}`);
-const kontakt = () => side('kontakt', 'Kontakt', `<h1>Kontakt</h1><p>Har du ris, ros eller gode ideer til forummet, så skriv til os her.</p><form id="kontaktform"><label for="k-navn">Dit navn</label><input id="k-navn" autocomplete="off"><label for="k-tekst">Besked</label><textarea id="k-tekst" rows="6"></textarea><button class="button">Send</button></form><p id="kontaktsvar" role="status"></p>`);
+const links = () => side('links', 'Links', `<h1>Links</h1><p>Her lå links til blogs, foreninger og værktøjer for testere. De gamle links er ikke taget med, da mange af siderne er væk i dag.</p><p>To steder at læse om softwaretest i dag:</p><ul><li><a href="https://www.istqb.org">ISTQB</a></li><li><a href="https://www.dstb.dk">Danish Software Testing Board</a></li></ul>${tilbage}`);
+const kontakt = () => side('kontakt', 'Kontakt', `<h1>Kontakt</h1><p><b>Formularen er kun til pynt.</b> Den viser, hvordan kontaktsiden kunne se ud dengang. Det, du skriver, bliver hverken sendt eller gemt.</p><form id="kontaktform"><label for="k-navn">Dit navn</label><input id="k-navn" autocomplete="off"><label for="k-tekst">Besked</label><textarea id="k-tekst" rows="6"></textarea><button class="button">Send</button></form><p id="kontaktsvar" role="status"></p>`);
 const om = () => side('', 'Om denne genskabelse', `<h1>Om denne genskabelse</h1>
-<p>softwaretestforum.dk var et dansk netværk og debatforum for folk, der arbejdede professionelt med softwaretest. Denne side er lavet med nostalgi for øje og viser, hvordan det så ud i sommeren 2008. Forummet er ikke aktivt.</p>
+<p>softwaretestforum.dk var et dansk netværk og debatforum for folk, der arbejdede professionelt med softwaretest. Denne side er ren nostalgi: et kig på, hvordan det så ud og føltes at klikke rundt i sommeren 2008. Forummet er ikke aktivt, og det er ikke meningen, at det skal blive det.</p>
 <h2>Det, der er ægte</h2>
 <p>Forsidens grafik, farver og opbygning kommer fra en backup af den rigtige side. Velkomstteksten, menuerne og de første forumkategorier er læst af fra små, gamle skærmbilleder.</p>
 <h2>Det, der er genskabt</h2>
@@ -79,11 +79,11 @@ const om = () => side('', 'Om denne genskabelse', `<h1>Om denne genskabelse</h1>
 <p>Man kan klikke rundt, men ikke logge ind, søge eller skrive. Siden gemmer ingenting om dig.</p>${tilbage}`);
 
 // ---------- Bloggen ----------
-const blogs = () => `<div id="blog"><header><h1>Testerens dagbog</h1><p>Små historier fra et langt liv med fejl. Et supplement til debatten på Software Test Forum.</p></header><div class="cols"><main>${BLOG.map(([t, d, p]) => `<article><div class="d">${d}</div><h2>${esc(t)}</h2>${p.map(x => `<p>${esc(x)}</p>`).join('')}</article>`).join('')}</main><aside><h2>Blogarkiv</h2><p>2008 (2)<br>&nbsp; august (1)<br>&nbsp; juli (1)</p><h2>Om mig</h2><p>Opdigtet tester med rigtig kaffe i koppen.</p><p><a href="#forside">Til Software Test Forum</a></p></aside></div></div>`;
+const blogs = () => `<div id="blog"><header><h1>Testerens dagbog</h1><p>Små historier fra et langt liv med fejl. Et supplement til debatten på Software Test Forum.</p></header><div class="cols"><main>${BLOG.map(([t, d, p]) => `<article><div class="d">${d}</div><h2>${esc(t)}</h2>${p.map(x => `<p>${esc(x)}</p>`).join('')}</article>`).join('')}</main><aside><h2>Blogarkiv</h2><p>2008 (2)<br>&nbsp; august (1)<br>&nbsp; juli (1)</p><h2>Om mig</h2><p>Opdigtet tester med rigtig kaffe i koppen.</p><p>Nostalgisk genskabelse. Ikke et aktivt forum. <a href="#om">Læs mere</a></p><p><a href="#forside">Til Software Test Forum</a></p></aside></div></div>`;
 
 // ---------- Forummet ----------
 const NAV = [['faq','FAQ'],['ikke-aktiv','Search'],['medlemmer','Memberlist'],['ikke-aktiv','Usergroups'],['ikke-aktiv','Register'],['ikke-aktiv','Profile'],['ikke-aktiv','Log in to check your private messages'],['ikke-aktiv','Log in']];
-const ramme = indhold => `<div id="forum"><div id="top"><a id="logo" href="#forum">Software Test Forum</a><div><b>www.softwaretestforum.dk</b><p>Virtuelle netværks Forum for dem som arbejder professionelt med software test.</p><nav aria-label="Forummenu">${NAV.map(([h, n]) => `<a href="#${h}">${mini}${n}</a>`).join(' ')}</nav></div></div><main>${indhold}</main><p class="copy"><a href="#forside">Tilbage til forsiden</a><br><br>Udseende efter phpBB 2 (subSilver) &copy; phpBB Group</p></div>`;
+const ramme = indhold => `<div id="forum"><div id="top"><a id="logo" href="#forum">Software Test Forum</a><div><b>www.softwaretestforum.dk</b><p>Virtuelle netværks Forum for dem som arbejder professionelt med software test.</p><nav aria-label="Forummenu">${NAV.map(([h, n]) => `<a href="#${h}">${mini}${n}</a>`).join(' ')}</nav></div></div><main>${indhold}</main><p class="copy">Nostalgisk genskabelse. Ikke et aktivt forum. <a href="#om">Læs mere</a><br><br><a href="#forside">Tilbage til forsiden</a><br><br>Udseende efter phpBB 2 (subSilver) &copy; phpBB Group</p></div>`;
 const sti = (...dele) => `<div class="nav"><a href="#forum">www.softwaretestforum.dk Forum Index</a>${dele.map(d => ' -&gt; ' + d).join('')}</div>`;
 
 const oversigt = () => ramme(`<div class="bar"><div>The time now is ${dato(NU)}${sti()}</div><div class="r"><a href="#ubesvarede">View unanswered posts</a></div></div>
@@ -138,7 +138,7 @@ const vis = () => {
   app.innerHTML = html;
   document.body.className = html.startsWith('<div id="forum"') ? 'f' : html.startsWith('<div id="blog"') ? 'b' : '';
   const o = app.querySelector('h1');
-  document.title = h === 'forside' || !o ? 'Software Test Forum' : `${o.textContent} - Software Test Forum`;
+  document.title = h === 'forside' || !o ? 'Software Test Forum (genskabt)' : `${o.textContent} - Software Test Forum (genskabt)`;
   if (nu) { scrollTo(0, 0); const mål = app.querySelector('main'); mål.tabIndex = -1; mål.style.outline = 'none'; mål.focus({preventScroll: true}); }
   nu = h;
 };
