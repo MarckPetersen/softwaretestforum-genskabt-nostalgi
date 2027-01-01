@@ -151,3 +151,11 @@ const BLOG = [
   ['Om at stille det ekstra spørgsmål', '11. august 2008', ['I går sad jeg til et møde, hvor alle nikkede. Kravet var klart, løsningen var klar, og klokken var fem minutter i frokost.', 'Så spurgte jeg, hvad der sker, hvis kunden ikke har en adresse. Vi kom for sent til frokost. Men vi fandt også den fejl, der ellers var blevet fundet af kunden i november.', 'En testers vigtigste værktøj er stadig et spørgsmål, der begynder med "hvad nu hvis".']],
   ['Fejlen der ikke kunne genskabes', '28. juli 2008', ['Den kom kun om torsdagen. Jeg brugte to torsdage på at opdage det og en tredje på at blive troet.', 'Det viste sig, at en oprydning kørte hver torsdag klokken 14. Moralen er, at "kan ikke genskabes" bare betyder "vi har ikke kigget på kalenderen endnu".']]
 ];
+
+// Opdigtede sponsorer på forsiden: [navn, slogan, logo (SVG-indhold, 64 x 64)]
+const SPONSORER = [
+  ['Grænseværdi Consult', 'Vi tester lige til kanten', '<rect x="4" y="4" width="56" height="56" rx="10" fill="#1f5f9e"/><path d="M14 46h36M14 46V16" stroke="#fff" stroke-width="3" fill="none"/><path d="M14 42h16V22h18" stroke="#ffa34f" stroke-width="5" fill="none"/>'],
+  ['Kaffe & Krav A/S', 'Testledelse med varme i koppen', '<circle cx="32" cy="32" r="28" fill="#7a4a24"/><path d="M17 28h25v12a9 9 0 0 1-9 9h-7a9 9 0 0 1-9-9z" fill="#fff"/><path d="M42 31h3a5 5 0 0 1 0 11h-3" fill="none" stroke="#fff" stroke-width="3"/><path d="M22 36l5 5 9-9" fill="none" stroke="#46ac13" stroke-width="4"/><path d="M25 23c-3-4 3-5 0-9M34 23c-3-4 3-5 0-9" fill="none" stroke="#fff" stroke-width="2.5"/>'],
+  ['Mariehønen Test ApS', 'Vi finder dem, før kunden gør', '<path d="M32 12v46M32 14l-7-8M32 14l7-8" stroke="#222" stroke-width="3" fill="none"/><circle cx="32" cy="18" r="9" fill="#222"/><ellipse cx="32" cy="38" rx="22" ry="21" fill="#c8201c"/><path d="M32 17v42" stroke="#222" stroke-width="3"/><g fill="#222"><circle cx="22" cy="31" r="4"/><circle cx="42" cy="31" r="4"/><circle cx="20" cy="44" r="4"/><circle cx="44" cy="44" r="4"/></g>'],
+  ['Grøn Bjælke Gruppen', 'Automatisering, der består', '<rect x="4" y="12" width="56" height="40" rx="6" fill="#2b3a46"/><rect x="11" y="20" width="42" height="9" rx="2" fill="#46ac13"/><rect x="11" y="35" width="42" height="9" rx="2" fill="#46ac13"/><path d="M12 22h40M12 37h40" stroke="#a5e07f" stroke-width="2"/>']
+];

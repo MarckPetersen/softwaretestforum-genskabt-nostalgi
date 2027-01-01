@@ -60,7 +60,11 @@ const forside = () => side('forside', '', `<h1>Velkommen til "Software Test Foru
 <p>Dette virtuelle forum er for dem der arbejder professionelt med software test. Omdrejningspunktet er det tilhørende gratis virtuelle forum og mulighed for at følge forskellige personers professionelle synsvinkler og erfaringer via Blogs.</p>
 <p>Under menuen til venstre vil du finde et menu punkt der hedder <a href="#forum">"Virtuelle forum"</a>. Her vil du kunne dele viden ved at stille og svare på spørgsmål, med en bred vifte af udfordringer i forhold til at arbejde professionelt med software test. Du vil eksempelvis kunne se følgende kategorier: Teknikker til test, Test Automatisering, Test Management, Kvalitetssikring, Test værktøjer og kurser, certificering, jobs.</p>
 <p>Under menuen til venstre vil du også finde et menu punkt der hedder <a href="#blogs">"Blogs"</a>. Her vil forskellige personer publicere deres Blog og fortælle om erfaringer fra professionen som tester.</p>
-<p><br>Hilsen<br>Softwaretestforum</p>`);
+<p><br>Hilsen<br>Softwaretestforum</p>
+<section id="sponsorer" aria-labelledby="sponsortitel"><h2 id="sponsortitel">Sponsorer</h2>
+<p>Forummet blev sponsoreret af firmaer, der så en interesse i at styrke vidensdelingen og opbygningen af et forum om softwaretest til gavn for hele branchen.</p>
+<ul>${SPONSORER.map(([navn, slogan, logo]) => `<li><svg viewBox="0 0 64 64" aria-hidden="true">${logo}</svg><b>${esc(navn)}</b><span>${esc(slogan)}</span></li>`).join('')}</ul>
+<p class="small">Firmaerne og logoerne her er opdigtede.</p></section>`);
 
 const artikel = id => {
   const a = ARTIKLER[id] || JOB[id] || MOEDER[id];
@@ -83,7 +87,7 @@ const om = () => side('', 'Historien bag forummet', `<h1>Historien bag softwaret
 <h2>Det, der er genskabt</h2>
 <p>Forummets tabeller, farver og ikoner er tegnet på ny efter et gammelt skærmbillede. Resten af kategorierne er et bud.</p>
 <h2>Det, der er opdigtet</h2>
-<p>Alle brugere, indlæg, artikler, jobopslag, møder og blogindlæg er fundet på til lejligheden. Ligheder med rigtige testere skyldes, at testere ligner hinanden.</p>
+<p>Alle brugere, indlæg, artikler, jobopslag, møder og blogindlæg er fundet på til lejligheden. Det samme er de fire sponsorer på forsiden. Ligheder med rigtige testere skyldes, at testere ligner hinanden.</p>
 <p>Man kan klikke rundt, men ikke logge ind, søge eller skrive. Siden gemmer ingenting om dig.</p>${tilbage}`);
 
 // ---------- Bloggen ----------

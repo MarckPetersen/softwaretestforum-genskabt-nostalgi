@@ -33,6 +33,12 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #ffa3
 .thumbs{float:right;width:212px;margin:20px 0 10px 16px}
 .thumbs a{display:block;margin-bottom:16px;color:#000!important}
 .thumbs img{display:block;width:200px;height:auto;border:1px solid #ccc}
+#sponsorer{clear:both;padding-top:8px}
+#content #sponsortitel{font-size:17px;padding-bottom:3px;border-bottom:1px solid #600}
+#sponsorer ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 10px;padding:0;list-style:none}
+#sponsorer li{display:flex;flex-direction:column;align-items:center;gap:3px;padding:12px 8px;text-align:center;border:1px solid #7ea4c9;border-radius:8px;background:linear-gradient(#fff,#dce7f3)}
+#sponsorer svg{width:64px;height:64px;margin-bottom:4px}
+#sponsorer b{color:#396c9f}#sponsorer span{font-size:14px;color:#444}
 #site .back_button{display:inline-block;width:102px;height:20px;line-height:20px;padding-left:25px;margin-top:5px;font-size:12px;font-weight:bold;color:#fff;background:url(img/backbutton.gif)}
 #bottom{height:20px;background:url(img/bottom_left.jpg) no-repeat left,url(img/bottom_right.jpg) no-repeat right,url(img/bottom.gif) repeat-x}
 #footer{background:#000;border-top:2px solid #ccc;color:#fff;text-align:center;padding:8px 30px 60px}
@@ -106,6 +112,7 @@ body.b{background:#1b2f45}
    Infoboksen forstørres lidt mindre, så den ikke dækker for meget. */
 @media(min-width:901px){body{zoom:1.25}}
 @media(min-width:1500px){body{zoom:1.5}#note{zoom:.8}}
+@media(min-width:1800px){#sponsorer ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
 
 @media(max-width:1199px){
   #maincontent{grid-template-columns:188px minmax(0,1fr)}

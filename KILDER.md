@@ -10,6 +10,6 @@
 
 **Gæt:** de øvrige forumkategorier og deres beskrivelser.
 
-**Opdigtet:** brugere, indlæg, artikler, job, møder og blogindlæg.
+**Opdigtet:** brugere, indlæg, artikler, job, møder, blogindlæg og de fire sponsorer på forsiden med navne og logoer.
 
-**Bevidst udeladt:** billeder af medlemmer og interviewede, sponsorlogoer og den gamle besøgstæller.
+**Bevidst udeladt:** billeder af medlemmer og interviewede, de rigtige sponsorers logoer og den gamle besøgstæller.
