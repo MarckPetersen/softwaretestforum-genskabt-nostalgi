@@ -66,14 +66,18 @@ const artikel = id => {
   const a = ARTIKLER[id] || JOB[id] || MOEDER[id];
   return a && side('', a[0], `<h1>${esc(a[0])}</h1><p class="small">${kortDato(a[1])}</p>${a[2].map(p => `<p>${esc(p)}</p>`).join('')}${tilbage}`);
 };
-const links = () => side('links', 'Links', `<h1>Links</h1><p>Her lå links til blogs, foreninger og værktøjer for testere. De gamle links er ikke taget med, da mange af siderne er væk i dag.</p><p>To steder at læse om softwaretest i dag, og stedet, hvor forummets fællesskab lever videre:</p><ul><li><a href="https://www.linkedin.com/groups/82683/">Software Test Forum på LinkedIn</a></li><li><a href="https://www.istqb.org">ISTQB</a></li><li><a href="https://www.dstb.dk">Danish Software Testing Board</a></li></ul>${tilbage}`);
+const links = () => side('links', 'Links', `<h1>Links</h1><p>Her lå links til blogs, foreninger og værktøjer for testere. De gamle links er ikke taget med, da mange af siderne er væk i dag.</p><p>Forummets gruppe på LinkedIn og to steder at læse om softwaretest i dag:</p><ul><li><a href="https://www.linkedin.com/groups/82683/">Software Test Forum på LinkedIn</a></li><li><a href="https://www.istqb.org">ISTQB</a></li><li><a href="https://www.dstb.dk">Danish Software Testing Board</a></li></ul>${tilbage}`);
 const kontakt = () => side('kontakt', 'Kontakt', `<h1>Kontakt</h1><p><b>Formularen er kun til pynt.</b> Den viser, hvordan kontaktsiden kunne se ud dengang. Det, du skriver, bliver hverken sendt eller gemt.</p><form id="kontaktform"><label for="k-navn">Dit navn</label><input id="k-navn" autocomplete="off"><label for="k-tekst">Besked</label><textarea id="k-tekst" rows="6"></textarea><button class="button">Send</button></form><p id="kontaktsvar" role="status"></p>`);
-const om = () => side('', 'Om denne genskabelse', `<h1>Om denne genskabelse</h1>
-<p>softwaretestforum.dk var et dansk netværk og debatforum for folk, der arbejdede professionelt med softwaretest. Denne side er ren nostalgi: et kig på, hvordan det så ud og føltes at klikke rundt i sommeren 2008. Forummet er ikke aktivt, og det er ikke meningen, at det skal blive det.</p>
-<h2>Forummets historie</h2>
-<p>softwaretestforum.dk blev startet i januar 2008 som et af Danmarks første netfællesskaber om softwaretest og kvalitetssikring. Her delte testere, testledere og andre med interesse for faget viden og erfaringer på tværs af brancher.</p>
-<p>Forummet nåede op på over 600 medlemmer og mere end 2.500 debattråde. Det blev sponsoreret af blandt andre TestHuset, 7N, TestExpo, Sogeti Danmark, Delta, Ative, DANSK-IT og Softwaretest.dk.</p>
-<p>På et tidspunkt gik forummet over til at være en gruppe på LinkedIn, og selve platformen sluttede i januar 2018. Fællesskabet lever videre i <a href="https://www.linkedin.com/groups/82683/">gruppen på LinkedIn</a>, som er åben for alle, der brænder for kvalitet, test og værktøjer.</p>
+const om = () => side('', 'Historien bag forummet', `<h1>Historien bag softwaretestforum.dk</h1>
+<p>Jeg er iværksætter, teknologientusiast og community manager, og i 2008 grundlagde jeg softwaretestforum.dk. Det blev et af Danmarks første netfællesskaber om softwaretest og kvalitetssikring.</p>
+<h2>Et sted at dele viden</h2>
+<p>Forummet var for dem, der arbejdede professionelt med softwaretest, testledelse og de værktøjer, der hører til. Her kunne man stille spørgsmål, dele erfaringer og møde andre fra faget på tværs af brancher.</p>
+<h2>Det voksede</h2>
+<p>Forummet blev kendt i testmiljøet og nåede op på over 600 medlemmer og 2.500 debattråde. Det blev sponsoreret af førende navne i branchen: TestHuset, 7N, TestExpo, Sogeti Danmark, Delta, Ative, DANSK-IT og Softwaretest.dk.</p>
+<h2>Fra forum til LinkedIn</h2>
+<p>softwaretestforum.dk kørte fra 2008 til 2018. Undervejs gik det over til at være <a href="https://www.linkedin.com/groups/82683/">en gruppe på LinkedIn</a>.</p>
+<h2>Hvorfor genskabe det?</h2>
+<p>Af ren nostalgi. Siden viser, hvordan det så ud og føltes at klikke rundt i sommeren 2008. Forummet er ikke aktivt, og det er ikke meningen, at det skal blive det.</p>
 <h2>Det, der er ægte</h2>
 <p>Forsidens grafik, farver og opbygning kommer fra en backup af den rigtige side. Velkomstteksten, menuerne og de første forumkategorier er læst af fra små, gamle skærmbilleder.</p>
 <h2>Det, der er genskabt</h2>
