@@ -140,12 +140,12 @@ const faq = () => ramme(`<h1>Frequently Asked Questions</h1><div class="bar">${s
 const ikkeAktiv = () => ramme(`<div class="bar">${sti()}</div><table class="line info"><thead><tr><th>Information</th></tr></thead><tbody><tr><td>Det her er en genskabelse, så funktionen virker ikke.<br><br><a href="#" id="retur">Klik her for at gå tilbage</a><br><a href="#om">Læs om genskabelsen</a></td></tr></tbody></table>`);
 
 // ---------- Links i ny fane ----------
-// 'alle' = alle links, 'eksterne' = kun links til andre sider. "Tilbage"-links bliver altid i samme fane.
+// 'alle' = alle links, 'eksterne' = kun links til andre sider. Menupunkter, "Home" og "Tilbage" bliver altid i samme fane.
 // Inde på forummet skifter links bare siden. Kun links til andre hjemmesider åbner i ny fane dér.
 const NY_FANE = 'alle';
 const nyFane = () => document.querySelectorAll('a[href]').forEach(a => {
   const ekstern = /^https?:/.test(a.getAttribute('href'));
-  const sammeFane = a.matches('.back_button, .tilbage, #retur') || (!ekstern && (NY_FANE !== 'alle' || document.body.className === 'f'));
+  const sammeFane = a.matches('.mainlevel, #date + span a, #sitetitle a, .back_button, .tilbage, #retur') || (!ekstern && (NY_FANE !== 'alle' || document.body.className === 'f'));
   a.target = sammeFane ? '' : '_blank';
   a.rel = sammeFane ? '' : 'noopener';
 });
