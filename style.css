@@ -102,9 +102,15 @@ body.b{background:#1b2f45}
 #note div{padding:9px 10px}#note p{margin:0 0 6px}#note a{color:#004f80;font-weight:bold}
 #note:not(.open){width:170px}#note:not(.open) div{display:none}
 
-@media(max-width:900px){
+/* Del 5: Størrelse. Hele siden forstørres på computerskærme. Ret tallene for større eller mindre visning.
+   Infoboksen forstørres lidt mindre, så den ikke dækker for meget. */
+@media(min-width:901px){body{zoom:1.25}}
+@media(min-width:1500px){body{zoom:1.5}#note{zoom:.8}}
+
+@media(max-width:1199px){
   #maincontent{grid-template-columns:188px minmax(0,1fr)}
   #right{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:0 10px}
+  #logo{width:220px}
 }
 @media(max-width:640px){
   body{font-size:16px}
