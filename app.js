@@ -66,10 +66,14 @@ const artikel = id => {
   const a = ARTIKLER[id] || JOB[id] || MOEDER[id];
   return a && side('', a[0], `<h1>${esc(a[0])}</h1><p class="small">${kortDato(a[1])}</p>${a[2].map(p => `<p>${esc(p)}</p>`).join('')}${tilbage}`);
 };
-const links = () => side('links', 'Links', `<h1>Links</h1><p>Her lå links til blogs, foreninger og værktøjer for testere. De gamle links er ikke taget med, da mange af siderne er væk i dag.</p><p>To steder at læse om softwaretest i dag:</p><ul><li><a href="https://www.istqb.org">ISTQB</a></li><li><a href="https://www.dstb.dk">Danish Software Testing Board</a></li></ul>${tilbage}`);
+const links = () => side('links', 'Links', `<h1>Links</h1><p>Her lå links til blogs, foreninger og værktøjer for testere. De gamle links er ikke taget med, da mange af siderne er væk i dag.</p><p>To steder at læse om softwaretest i dag, og stedet, hvor forummets fællesskab lever videre:</p><ul><li><a href="https://www.linkedin.com/groups/82683/">Software Test Forum på LinkedIn</a></li><li><a href="https://www.istqb.org">ISTQB</a></li><li><a href="https://www.dstb.dk">Danish Software Testing Board</a></li></ul>${tilbage}`);
 const kontakt = () => side('kontakt', 'Kontakt', `<h1>Kontakt</h1><p><b>Formularen er kun til pynt.</b> Den viser, hvordan kontaktsiden kunne se ud dengang. Det, du skriver, bliver hverken sendt eller gemt.</p><form id="kontaktform"><label for="k-navn">Dit navn</label><input id="k-navn" autocomplete="off"><label for="k-tekst">Besked</label><textarea id="k-tekst" rows="6"></textarea><button class="button">Send</button></form><p id="kontaktsvar" role="status"></p>`);
 const om = () => side('', 'Om denne genskabelse', `<h1>Om denne genskabelse</h1>
 <p>softwaretestforum.dk var et dansk netværk og debatforum for folk, der arbejdede professionelt med softwaretest. Denne side er ren nostalgi: et kig på, hvordan det så ud og føltes at klikke rundt i sommeren 2008. Forummet er ikke aktivt, og det er ikke meningen, at det skal blive det.</p>
+<h2>Forummets historie</h2>
+<p>softwaretestforum.dk blev startet i januar 2008 som et af Danmarks første netfællesskaber om softwaretest og kvalitetssikring. Her delte testere, testledere og andre med interesse for faget viden og erfaringer på tværs af brancher.</p>
+<p>Forummet nåede op på over 600 medlemmer og mere end 2.500 debattråde. Det blev sponsoreret af blandt andre TestHuset, 7N, TestExpo, Sogeti Danmark, Delta, Ative, DANSK-IT og Softwaretest.dk.</p>
+<p>På et tidspunkt gik forummet over til at være en gruppe på LinkedIn, og selve platformen sluttede i januar 2018. Fællesskabet lever videre i <a href="https://www.linkedin.com/groups/82683/">gruppen på LinkedIn</a>, som er åben for alle, der brænder for kvalitet, test og værktøjer.</p>
 <h2>Det, der er ægte</h2>
 <p>Forsidens grafik, farver og opbygning kommer fra en backup af den rigtige side. Velkomstteksten, menuerne og de første forumkategorier er læst af fra små, gamle skærmbilleder.</p>
 <h2>Det, der er genskabt</h2>
@@ -83,7 +87,7 @@ const blogs = () => `<div id="blog"><header><h1>Testerens dagbog</h1><p>Små his
 
 // ---------- Forummet ----------
 const NAV = [['faq','FAQ'],['ikke-aktiv','Search'],['medlemmer','Memberlist'],['ikke-aktiv','Usergroups'],['ikke-aktiv','Register'],['ikke-aktiv','Profile'],['ikke-aktiv','Log in to check your private messages'],['ikke-aktiv','Log in']];
-const ramme = indhold => `<div id="forum"><div id="top"><a id="logo" href="#forum">Software Test Forum</a><div><b>www.softwaretestforum.dk</b><p>Virtuelle netværks Forum for dem som arbejder professionelt med software test.</p><nav aria-label="Forummenu">${NAV.map(([h, n]) => `<a href="#${h}">${mini}${n}</a>`).join(' ')}</nav></div></div><main>${indhold}</main><p class="copy">Nostalgisk genskabelse. Ikke et aktivt forum. <a href="#om">Læs mere</a><br><br><a href="#forside">Tilbage til forsiden</a><br><br>Udseende efter phpBB 2 (subSilver) &copy; phpBB Group</p></div>`;
+const ramme = indhold => `<div id="forum"><div id="top"><a id="logo" href="#forum">Software Test Forum</a><div><b>www.softwaretestforum.dk</b><p>Virtuelle netværks Forum for dem som arbejder professionelt med software test.</p><nav aria-label="Forummenu">${NAV.map(([h, n]) => `<a href="#${h}">${mini}${n}</a>`).join(' ')}</nav></div></div><main>${indhold}</main><p class="copy">Nostalgisk genskabelse. Ikke et aktivt forum. <a href="#om">Læs mere</a><br><br><a class="tilbage" href="#forside">Tilbage til forsiden</a><br><br>Udseende efter phpBB 2 (subSilver) &copy; phpBB Group</p></div>`;
 const sti = (...dele) => `<div class="nav"><a href="#forum">www.softwaretestforum.dk Forum Index</a>${dele.map(d => ' -&gt; ' + d).join('')}</div>`;
 
 const oversigt = () => ramme(`<div class="bar"><div>The time now is ${dato(NU)}${sti()}</div><div class="r"><a href="#ubesvarede">View unanswered posts</a></div></div>
@@ -127,6 +131,16 @@ const faq = () => ramme(`<h1>Frequently Asked Questions</h1><div class="bar">${s
 ].map(([q, a]) => `<tr class="cat"><td>${q}</td></tr><tr><td>${a}</td></tr>`).join('')}</tbody></table>`);
 const ikkeAktiv = () => ramme(`<div class="bar">${sti()}</div><table class="line info"><thead><tr><th>Information</th></tr></thead><tbody><tr><td>Det her er en genskabelse, så funktionen virker ikke.<br><br><a href="#" id="retur">Klik her for at gå tilbage</a><br><a href="#om">Læs om genskabelsen</a></td></tr></tbody></table>`);
 
+// ---------- Links i ny fane ----------
+// 'alle' = alle links, 'eksterne' = kun links til andre sider. "Tilbage"-links bliver altid i samme fane.
+const NY_FANE = 'alle';
+const nyFane = () => document.querySelectorAll('a[href]').forEach(a => {
+  const ekstern = /^https?:/.test(a.getAttribute('href'));
+  if (a.matches('.back_button, .tilbage, #retur') || (NY_FANE !== 'alle' && !ekstern)) return;
+  a.target = '_blank';
+  a.rel = 'noopener';
+});
+
 // ---------- Navigation ----------
 const SIDER = {forside, links, kontakt, om, blogs, forum: oversigt, medlemmer, faq, ubesvarede, 'ikke-aktiv': ikkeAktiv};
 const MEDID = {forum: forumside, emne: emneside, bruger: profil, artikel};
@@ -136,6 +150,7 @@ const vis = () => {
   if (h === 'ikke-aktiv' && nu && nu !== h) forrige = nu;
   const html = (m && MEDID[m[1]] ? MEDID[m[1]](+m[2]) : Object.hasOwn(SIDER, h) && SIDER[h]()) || forside();
   app.innerHTML = html;
+  nyFane();
   document.body.className = html.startsWith('<div id="forum"') ? 'f' : html.startsWith('<div id="blog"') ? 'b' : '';
   const o = app.querySelector('h1');
   document.title = h === 'forside' || !o ? 'Software Test Forum (genskabt)' : `${o.textContent} - Software Test Forum (genskabt)`;
@@ -150,6 +165,7 @@ app.addEventListener('submit', e => { e.preventDefault(); document.getElementByI
 const note = document.getElementById('note'), knap = document.getElementById('noteknap');
 const aaben = ja => { note.classList.toggle('open', ja); knap.setAttribute('aria-expanded', ja); document.getElementById('notetegn').textContent = ja ? '–' : '+'; };
 knap.addEventListener('click', () => aaben(!note.classList.contains('open')));
-aaben(innerWidth > 640);
+// Kun foldet ud på forsiden, så den ikke fylder i hver ny fane
+aaben(innerWidth > 640 && ['', '#', '#forside'].includes(location.hash));
 vis();
 }
