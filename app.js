@@ -133,12 +133,13 @@ const ikkeAktiv = () => ramme(`<div class="bar">${sti()}</div><table class="line
 
 // ---------- Links i ny fane ----------
 // 'alle' = alle links, 'eksterne' = kun links til andre sider. "Tilbage"-links bliver altid i samme fane.
+// Inde på forummet skifter links bare siden. Kun links til andre hjemmesider åbner i ny fane dér.
 const NY_FANE = 'alle';
 const nyFane = () => document.querySelectorAll('a[href]').forEach(a => {
   const ekstern = /^https?:/.test(a.getAttribute('href'));
-  if (a.matches('.back_button, .tilbage, #retur') || (NY_FANE !== 'alle' && !ekstern)) return;
-  a.target = '_blank';
-  a.rel = 'noopener';
+  const sammeFane = a.matches('.back_button, .tilbage, #retur') || (!ekstern && (NY_FANE !== 'alle' || document.body.className === 'f'));
+  a.target = sammeFane ? '' : '_blank';
+  a.rel = sammeFane ? '' : 'noopener';
 });
 
 // ---------- Navigation ----------
@@ -150,8 +151,8 @@ const vis = () => {
   if (h === 'ikke-aktiv' && nu && nu !== h) forrige = nu;
   const html = (m && MEDID[m[1]] ? MEDID[m[1]](+m[2]) : Object.hasOwn(SIDER, h) && SIDER[h]()) || forside();
   app.innerHTML = html;
-  nyFane();
   document.body.className = html.startsWith('<div id="forum"') ? 'f' : html.startsWith('<div id="blog"') ? 'b' : '';
+  nyFane();
   const o = app.querySelector('h1');
   document.title = h === 'forside' || !o ? 'Software Test Forum (genskabt)' : `${o.textContent} - Software Test Forum (genskabt)`;
   if (nu) { scrollTo(0, 0); const mål = app.querySelector('main'); mål.tabIndex = -1; mål.style.outline = 'none'; mål.focus({preventScroll: true}); }

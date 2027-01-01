@@ -4,7 +4,7 @@ Et nostalgisk kig på, hvordan softwaretestforum.dk så ud og føltes i sommeren
 
 - Ret indhold i `data.js`. Antal indlæg og "seneste indlæg" regnes ud automatisk.
 - Ret udseende i `style.css`.
-- Alle links åbner i en ny fane. Det styres af `NY_FANE` i `app.js`.
+- Links på forsiden og bloggen åbner i en ny fane. Inde på forummet skifter de bare siden. Det styres af `NY_FANE` i `app.js`.
 - Åbn `index.html` i en browser for at se siden.
 
 Det rigtige forum kørte fra 2008 til 2018. Fællesskabet lever videre i [gruppen på LinkedIn](https://www.linkedin.com/groups/82683/).
