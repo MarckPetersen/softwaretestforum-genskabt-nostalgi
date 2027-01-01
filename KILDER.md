@@ -1,0 +1,13 @@
+# Kilder
+
+**Ægte, fra backuppen:** forsidens grafik, farver og opbygning (skabelonen `sunshine`), smileys og rangstjerner.
+
+**Læst af fra små skærmbilleder (200 pixels brede, forsiden er fra 16. august 2008):** velkomstteksten, hovedmenuen, modulernes overskrifter, forummets top, den første forumkategori og "Teknikker til test". Enkelte ord er gættet, og stavning er rettet få steder.
+
+**Tegnet på ny:** forummets tabeller, ikoner og knapper samt bloggen.
+
+**Gæt:** de øvrige forumkategorier og deres beskrivelser.
+
+**Opdigtet:** brugere, indlæg, artikler, job, møder og blogindlæg.
+
+**Bevidst udeladt:** billeder af medlemmer og interviewede, sponsorlogoer og den gamle besøgstæller.
