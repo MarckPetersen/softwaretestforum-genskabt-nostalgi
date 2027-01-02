@@ -73,6 +73,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #ffa3
 .line .ic{width:46px;text-align:center}
 .line .ic svg{display:block;width:26px;height:26px;margin:auto}
 .fl{font-weight:bold}.sm{font-size:13px;line-height:1.4}
+.line .tal{padding:8px 6px;line-height:1.6}
 .ds{display:block;font-size:13px;line-height:1.45}
 .btn{display:inline-block;height:25px;line-height:23px;white-space:nowrap;padding:0 12px;font-size:14px;font-weight:bold;color:#069;border:1px solid #98aab1;border-radius:3px;background:linear-gradient(#fff,#d1d7dc)}
 .btn:hover{color:#dd6900}
